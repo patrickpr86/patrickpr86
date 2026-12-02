@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Treino PPL Definição — Máquinas (34 anos | 75kg | 1,70m)</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --card-border: #334155;
+    --accent: #f43f5e;
+    --accent-hover: #e11d48;
+    --secondary: #38bdf8;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --success: #10b981;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  body { background: var(--bg); color: var(--text); padding: 16px; max-width: 960px; margin: 0 auto; padding-bottom: 80px; }
+
+  header { text-align: center; padding: 20px 12px; background: linear-gradient(135deg, #1e293b, #0f172a); border: 1px solid var(--card-border); border-radius: 16px; margin-bottom: 20px; }
+  header h1 { font-size: 1.5rem; color: var(--text); margin-bottom: 6px; }
+  header p { color: var(--muted); font-size: 0.9rem; }
+  .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
+  .badge { background: rgba(244, 63, 94, 0.15); color: #fda4af; border: 1px solid rgba(244, 63, 94, 0.3); padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; }
+
+  input[name="tab"] { display: none; }
+  .tabs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-bottom: 20px; position: sticky; top: 8px; z-index: 20; background: rgba(15,23,42,.92); padding: 8px 0; backdrop-filter: blur(8px); }
+  @media (max-width: 640px) { .tabs { grid-template-columns: repeat(3, 1fr); } }
+  .tab-label { background: var(--card); border: 1px solid var(--card-border); color: var(--muted); text-align: center; padding: 10px 6px; border-radius: 10px; font-size: 0.82rem; font-weight: 600; cursor: pointer; transition: 0.2s; }
+  .tab-label small { display: block; font-size: 0.7rem; font-weight: 400; opacity: 0.8; margin-top: 2px; }
+  .tab-label.today { outline: 1px solid var(--secondary); }
+
+  #t1:checked ~ .tabs label[for="t1"],
+  #t2:checked ~ .tabs label[for="t2"],
+  #t3:checked ~ .tabs label[for="t3"],
+  #t4:checked ~ .tabs label[for="t4"],
+  #t5:checked ~ .tabs label[for="t5"],
+  #t6:checked ~ .tabs label[for="t6"] {
+    background: var(--accent); color: #fff; border-color: var(--accent);
+  }
+
+  .day-panel { display: none; }
+  #t1:checked ~ #p1,
+  #t2:checked ~ #p2,
+  #t3:checked ~ #p3,
+  #t4:checked ~ #p4,
+  #t5:checked ~ #p5,
+  #t6:checked ~ #p6 { display: block; }
+
+  .day-header { background: var(--card); border-left: 4px solid var(--accent); padding: 14px 16px; border-radius: 10px; margin-bottom: 16px; }
+  .day-header h2 { font-size: 1.15rem; margin-bottom: 4px; }
+  .day-header p { font-size: 0.85rem; color: var(--muted); }
+  .progress { margin-top: 10px; font-size: 0.8rem; color: var(--secondary); }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--card-border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+  .card.done { border-color: var(--success); opacity: 0.82; }
+
+  .alts { display: grid; grid-template-columns: 1fr 1fr; gap: 0; background: #0b1120; }
+  .alts figure { margin: 0; border-right: 1px solid var(--card-border); cursor: zoom-in; }
+  .alts figure:last-child { border-right: 0; }
+  .alts img { width: 100%; height: 168px; object-fit: contain; background: #0b1120; display: block; }
+  .alts figcaption { font-size: 0.68rem; line-height: 1.35; color: #e2e8f0; padding: 7px 8px 9px; background: #111827; min-height: 52px; }
+  .alts strong { display: block; color: var(--secondary); font-size: 0.7rem; margin-bottom: 2px; }
+
+  .muscle-tag { display: inline-block; background: rgba(56, 189, 248, 0.15); color: var(--secondary); border: 1px solid rgba(56, 189, 248, 0.3); font-size: 0.7rem; padding: 3px 8px; border-radius: 6px; font-weight: 600; }
+
+  .card-body { padding: 14px; flex: 1; display: flex; flex-direction: column; gap: 10px; }
+  .card-title { font-size: 1rem; font-weight: 700; color: #fff; }
+  .specs { display: flex; gap: 8px; flex-wrap: wrap; }
+  .spec-pill { background: #0f172a; border: 1px solid var(--card-border); padding: 4px 8px; border-radius: 6px; font-size: 0.78rem; color: #e2e8f0; }
+  .tip { font-size: 0.82rem; color: var(--muted); line-height: 1.4; flex: 1; }
+
+  .controls { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 10px; border-top: 1px solid var(--card-border); flex-wrap: wrap; }
+  .weight-box { display: flex; align-items: center; gap: 4px; font-size: 0.8rem; color: var(--muted); }
+  .weight-box input { width: 58px; background: #0f172a; border: 1px solid var(--card-border); color: #fff; padding: 5px; border-radius: 6px; text-align: center; font-size: 0.85rem; }
+
+  .btn-timer { background: #334155; color: #fff; border: none; padding: 6px 10px; border-radius: 6px; font-size: 0.78rem; cursor: pointer; font-weight: 600; }
+  .btn-timer:hover { background: #475569; }
+
+  .check-label { display: flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 600; cursor: pointer; color: var(--success); }
+  .check-label input { width: 16px; height: 16px; accent-color: var(--success); }
+
+  .cardio-box { margin-top: 18px; background: rgba(244, 63, 94, 0.1); border: 1px solid rgba(244, 63, 94, 0.35); border-radius: 12px; padding: 14px; }
+  .cardio-box h3 { font-size: 0.95rem; color: #fda4af; margin-bottom: 4px; }
+  .cardio-box p { font-size: 0.85rem; color: #e2e8f0; }
+
+  .guide-card { background: var(--card); border: 1px solid var(--card-border); border-radius: 12px; padding: 16px; margin-bottom: 14px; }
+  .guide-card h3 { color: var(--secondary); font-size: 1rem; margin-bottom: 8px; }
+  .guide-card ul { padding-left: 18px; color: #cbd5e1; font-size: 0.88rem; line-height: 1.6; }
+  .guide-card p { color: #cbd5e1; font-size: 0.88rem; line-height: 1.55; }
+
+  .disclaimer { text-align: center; font-size: 0.75rem; color: var(--muted); margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--card-border); }
+
+  .lightbox { display: none; position: fixed; inset: 0; background: rgba(2,6,23,.92); z-index: 50; align-items: center; justify-content: center; padding: 16px; }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: min(920px, 100%); max-height: 78vh; object-fit: contain; border-radius: 12px; background: #0b1120; }
+  .lightbox p { position: absolute; bottom: 18px; left: 16px; right: 16px; text-align: center; color: #e2e8f0; font-size: 0.9rem; }
+  .lightbox button { position: absolute; top: 12px; right: 12px; background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 8px 12px; cursor: pointer; font-weight: 700; }
+
+  .timer-overlay { display: none; position: fixed; inset: 0; background: rgba(2,6,23,.88); z-index: 60; align-items: center; justify-content: center; flex-direction: column; gap: 12px; }
+  .timer-overlay.open { display: flex; }
+  .timer-overlay .count { font-size: 4.5rem; font-weight: 800; letter-spacing: -0.04em; }
+  .timer-overlay button { background: var(--card); color: #fff; border: 1px solid var(--card-border); padding: 10px 16px; border-radius: 8px; cursor: pointer; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Ficha PPL — Definição &amp; Queima Abdominal</h1>
+  <p>Treino em Máquinas &amp; Polias • Segunda a Sexta</p>
+  <div class="badges">
+    <span class="badge">Mulher • 34 anos</span>
+    <span class="badge">75 kg • 1,70 m</span>
+    <span class="badge">Foco: Definição &amp; Cintura</span>
+    <span class="badge">Descanso: 45–60s</span>
+  </div>
+</header>
+
+<input type="radio" name="tab" id="t1" checked>
+<input type="radio" name="tab" id="t2">
+<input type="radio" name="tab" id="t3">
+<input type="radio" name="tab" id="t4">
+<input type="radio" name="tab" id="t5">
+<input type="radio" name="tab" id="t6">
+
+<div class="tabs">
+  <label class="tab-label" for="t1">SEG<small>Push A</small></label>
+  <label class="tab-label" for="t2">TER<small>Pull A</small></label>
+  <label class="tab-label" for="t3">QUA<small>Legs A</small></label>
+  <label class="tab-label" for="t4">QUI<small>Upper B</small></label>
+  <label class="tab-label" for="t5">SEX<small>Legs B</small></label>
+  <label class="tab-label" for="t6">GUIA<small>Dieta &amp; Dicas</small></label>
+</div>
+
+<div class="day-panel" id="p1">
+  <div class="day-header">
+    <h2>Segunda — Push A (Peito, Ombros, Tríceps &amp; Core)</h2>
+    <p>Ritmo metabólico: mantenha intervalos curtos (45–50s) para elevar o gasto calórico.</p>
+    <div class="progress" data-progress="p1"></div>
+  </div>
+  <div class="grid" id="grid-1"></div>
+  <div class="cardio-box">
+    <h3>Cardio pós-treino (queima abdominal)</h3>
+    <p><strong>20 min de esteira inclinada:</strong> inclinação 8% a 10% • velocidade 5,0 a 5,5 km/h (sem segurar no painel).</p>
+  </div>
+</div>
+
+<div class="day-panel" id="p2">
+  <div class="day-header">
+    <h2>Terça — Pull A (Costas, Posterior de Ombro &amp; Bíceps)</h2>
+    <p>Foco em postura e definição dorsal para afinar visualmente a linha da cintura.</p>
+    <div class="progress" data-progress="p2"></div>
+  </div>
+  <div class="grid" id="grid-2"></div>
+  <div class="cardio-box">
+    <h3>Cardio HIIT pós-treino (15 min)</h3>
+    <p><strong>Bike ou elíptico:</strong> 3 min aquecimento leve + 10 tiros de (30s ritmo forte / 45s ritmo leve) + 2 min desaquecimento.</p>
+  </div>
+</div>
+
+<div class="day-panel" id="p3">
+  <div class="day-header">
+    <h2>Quarta — Legs A (Foco Quadríceps, Adutores &amp; Abdômen)</h2>
+    <p>Controle a descida em 3 segundos para aumentar o tempo sob tensão.</p>
+    <div class="progress" data-progress="p3"></div>
+  </div>
+  <div class="grid" id="grid-3"></div>
+  <div class="cardio-box">
+    <h3>Finalizador de cintura (5 min)</h3>
+    <p><strong>Stomach vacuum:</strong> 4 séries de 20s puxando o umbigo para dentro e para cima, soltando todo o ar.</p>
+  </div>
+</div>
+
+<div class="day-panel" id="p4">
+  <div class="day-header">
+    <h2>Quinta — Push + Pull B (Superiores metabólico)</h2>
+    <p>Treino dinâmico alternando empurrar e puxar para manter a frequência cardíaca alta.</p>
+    <div class="progress" data-progress="p4"></div>
+  </div>
+  <div class="grid" id="grid-4"></div>
+  <div class="cardio-box">
+    <h3>Cardio pós-treino</h3>
+    <p><strong>20 min de escada ou transport (elíptico):</strong> ritmo moderado contínuo, respiração acelerada.</p>
+  </div>
+</div>
+
+<div class="day-panel" id="p5">
+  <div class="day-header">
+    <h2>Sexta — Legs B (Glúteos, Posteriores &amp; Core)</h2>
+    <p>Ênfase na cadeia posterior e ativação intensa de glúteos em máquinas e polias.</p>
+    <div class="progress" data-progress="p5"></div>
+  </div>
+  <div class="grid" id="grid-5"></div>
+  <div class="cardio-box">
+    <h3>Finalizador metabólico (12 min)</h3>
+    <p><strong>Esteira inclinada:</strong> 12 min em inclinação 10% a 12% em passo firme.</p>
+  </div>
+</div>
+
+<div class="day-panel" id="p6">
+  <div class="day-header">
+    <h2>Guia de definição &amp; metas (34 anos | 75 kg | 1,70 m)</h2>
+    <p>Ajustes práticos para acelerar a perda de gordura abdominal sem perder firmeza muscular.</p>
+  </div>
+  <div class="guide-card">
+    <h3>Metas nutricionais estimadas</h3>
+    <ul>
+      <li><strong>Calorias para déficit seguro:</strong> 1.650 a 1.850 kcal/dia (evita queda metabólica e flacidez).</li>
+      <li><strong>Proteína diária:</strong> 120 g a 140 g/dia (~1,6 a 1,8 g/kg) em 4 refeições.</li>
+      <li><strong>Carboidrato:</strong> 140 a 180 g, concentrados no pré e pós-treino.</li>
+      <li><strong>Gordura:</strong> 45 a 55 g (azeite, ovos, castanhas).</li>
+      <li><strong>Hidratação:</strong> 2,6 litros de água por dia (35 ml/kg) para reduzir retenção abdominal.</li>
+    </ul>
+  </div>
+  <div class="guide-card">
+    <h3>Como evoluir nas máquinas</h3>
+    <ul>
+      <li>Anote a carga neste app. Quando fechar todas as reps com folga, suba 1 pino ou 2,5 kg.</li>
+      <li>Primeiro ganhe amplitude e controle (3s na descida). Só depois aumente peso.</li>
+      <li>Se o aparelho estiver ocupado, use a <strong>segunda foto</strong> do card: é a variação equivalente.</li>
+      <li>A cada 6ª semana, faça deload: mesmas séries, 30% menos carga, sem HIIT.</li>
+    </ul>
+  </div>
+  <div class="guide-card">
+    <h3>Cintura, abdômen e o que realmente define</h3>
+    <ul>
+      <li>Não existe exercício que “queime só a barriga”. O déficit + proteína + estes treinos fazem o trabalho.</li>
+      <li>Vacuum e core melhoram a postura e a cintura visual; a gordura sai com consistência de 4–8 semanas.</li>
+      <li>Meta realista: −0,3 a −0,5 kg/semana. Mais rápido que isso costuma perder músculo e afrouxar a pele.</li>
+      <li>Durma 7–8h. Pouco sono aumenta fome e retenção no abdômen.</li>
+    </ul>
+  </div>
+  <div class="guide-card">
+    <h3>Como usar as fotos</h3>
+    <p>Cada exercício tem <strong>duas formas</strong> já salvas neste repositório (não são links externos). Toque na foto para ampliar. A da esquerda é o jeito principal em máquina/polia; a da direita é a alternativa se o aparelho estiver ocupado ou se o ombro/joelho pedir variação.</p>
+  </div>
+  <div class="guide-card">
+    <h3>Créditos das imagens</h3>
+    <p>Fotos e ilustrações do Wikimedia Commons, principalmente Everkinetic (CC BY-SA 3.0/4.0) e fotos de academia (CC BY / CC BY-SA). Arquivos locais na pasta <code>exercicios/</code>. Lista completa em <code>CREDITS.md</code>.</p>
+  </div>
+</div>
+
+<p class="disclaimer">Ficha educativa de treino em máquinas. Não substitui avaliação presencial. Se houver dor aguda, pare e ajuste a amplitude. Fotos de forma são referência visual, não um vídeo 1:1 do seu aparelho.</p>
+
+<div class="lightbox" id="lightbox" onclick="if(event.target===this)closeLb()">
+  <button type="button" onclick="closeLb()">Fechar</button>
+  <img id="lb-img" alt="">
+  <p id="lb-cap"></p>
+</div>
+<div class="timer-overlay" id="timer">
+  <div class="count" id="timer-count">50</div>
+  <p>Descanso</p>
+  <button type="button" onclick="stopTimer()">Pular</button>
+</div>
+
+<script>
+const STORE = "ppl-def-34-v1";
+const state = JSON.parse(localStorage.getItem(STORE) || '{"w":{},"d":{}}');
+function save(){ localStorage.setItem(STORE, JSON.stringify(state)); }
+
+const DAYS = {
+  1: [
+    { name:"Supino reto na máquina", muscle:"Peito", specs:["3×12–15","45–50s","RIR 2"], tip:"Costas coladas, peito aberto, não trave o cotovelo. Se o ombro incomodar, feche a pegada ou troque pelo inclinado.", alts:[
+      {img:"exercicios/peito-maquina.jpg", t:"Jeito 1 — Máquina sentada", d:"Empurre à altura do meio do peito, ombros baixos."},
+      {img:"exercicios/peito-inclinado-inicio.png", t:"Jeito 2 — Inclinado na máquina", d:"Banco 30–40°. Mesmo movimento, mais ênfase na parte alta."}
+    ]},
+    { name:"Desenvolvimento de ombros na máquina", muscle:"Ombros", specs:["3×12–15","45–50s","RIR 2"], tip:"Não arqueie a lombar. Empurre para cima e um pouco à frente, não atrás da cabeça.", alts:[
+      {img:"exercicios/ombro-maquina-foto.jpg", t:"Jeito 1 — Máquina guiada", d:"Encoste o dorso, cotovelos ~45° do tronco."},
+      {img:"exercicios/ombro-press.jpg", t:"Jeito 2 — Press no aparelho", d:"Se a máquina de desenvolvimento estiver ocupada, use este press com encosto."}
+    ]},
+    { name:"Crucifixo no peck deck", muscle:"Peito", specs:["3×12–15","45s","squeeze 1s"], tip:"Cotovelos levemente flexionados. Encoste os pads na linha do meio do peito, não nos antebraços altos.", alts:[
+      {img:"exercicios/pec-deck.jpg", t:"Jeito 1 — Peck deck", d:"Abra até sentir o peito, sem forçar a capsula do ombro."},
+      {img:"exercicios/crossover.png", t:"Jeito 2 — Crossover na polia", d:"Mesmo estímulo de peito se o voador estiver ocupado."}
+    ]},
+    { name:"Tríceps pulley", muscle:"Tríceps", specs:["3×12–15","45s","cotovelo fixo"], tip:"Cotovelos colados no tronco. Só o antebraço se move. No final, abra a corda ou leve a barra até a coxa.", alts:[
+      {img:"exercicios/triceps-corda-fim.png", t:"Jeito 1 — Corda", d:"Abre a corda embaixo. Mais cabeça lateral do tríceps."},
+      {img:"exercicios/triceps-barra-fim.png", t:"Jeito 2 — Barra V", d:"Pegada mais estável se o cotovelo doer na corda."}
+    ]},
+    { name:"Elevação lateral", muscle:"Ombro lateral", specs:["3×12–15","45s","pausa 1s"], tip:"Polegares levemente para baixo, sobe até a linha do ombro. Sem balanço.", alts:[
+      {img:"exercicios/ombro-voador.jpg", t:"Jeito 1 — Máquina voador lateral", d:"Ajuste o banco para os pads baterem no cotovelo, não no pulso."},
+      {img:"exercicios/elevacao-lateral.jpg", t:"Jeito 2 — Halteres (se a máquina acabar)", d:"Tronco levemente inclinado à frente, cotovelo mole."}
+    ]},
+    { name:"Abdominal na polia", muscle:"Core", specs:["3×15–20","40s","expira na subida"], tip:"Solte o ar e enrole o tronco. Não puxe só com o braço — o cabo segue o peito.", alts:[
+      {img:"exercicios/abdominal-cabo-1.png", t:"Jeito 1 — Posição inicial", d:"Joelhos estáveis, cabo acima da cabeça, lombar neutra."},
+      {img:"exercicios/abdominal-cabo-2.png", t:"Jeito 2 — Contração", d:"Leva o cabo em direção às coxas encolhendo o abdômen."}
+    ]}
+  ],
+  2: [
+    { name:"Puxada frente (lat pulldown)", muscle:"Costas", specs:["4×10–12","50–60s","peito alto"], tip:"Puxe a barra à clavícula, cotovelos para baixo. Sem jogar o tronco para trás.", alts:[
+      {img:"exercicios/puxada-foto.jpg", t:"Jeito 1 — Pegada aberta", d:"Joelho travado no apoio, peito estufado, barra à clavícula."},
+      {img:"exercicios/puxada-execucao.jpg", t:"Jeito 2 — Máquina / pegada média", d:"Mesmo padrão se a polia alta estiver ocupada."}
+    ]},
+    { name:"Remada sentada na polia", muscle:"Costas", specs:["4×10–12","50s","cotovelo raspa o tronco"], tip:"Comece com o ombro à frente (alonga o dorsal) e puxe o triângulo ao umbigo. Neutra a lombar.", alts:[
+      {img:"exercicios/remada-1.png", t:"Jeito 1 — Início alongado", d:"Braços estendidos, peito aberto, sem arredondar as costas."},
+      {img:"exercicios/remada-2.png", t:"Jeito 2 — Puxada ao tronco", d:"Cotovelos passam a linha do corpo, aperta as escápulas 1s."}
+    ]},
+    { name:"Crucifixo inverso / posterior", muscle:"Posterior de ombro", specs:["3×12–15","45s","leve"], tip:"Peso pequeno. Pense em 'abrir o peito' em vez de puxar com o trapézio.", alts:[
+      {img:"exercicios/posterior-ombro-1.png", t:"Jeito 1 — Crucifixo inverso", d:"Deitada ou no peck deck invertido, cotovelo mole."},
+      {img:"exercicios/face-pull-1.png", t:"Jeito 2 — Elevação posterior na polia", d:"Substitui o face pull: puxa afastando o cabo do corpo."}
+    ]},
+    { name:"Face pull na polia (ou equivalente)", muscle:"Posterior + trapézio médio", specs:["3×15","45s","rotação externa"], tip:"Puxa a corda em direção ao rosto, cotovelos altos, mãos para trás das orelhas.", alts:[
+      {img:"exercicios/face-pull-2.png", t:"Jeito 1 — Polia média/alta", d:"Corda na altura da cara, abre no final."},
+      {img:"exercicios/posterior-ombro-2.png", t:"Jeito 2 — Posterior com halter", d:"Se não houver corda, faça o crucifixo inverso."}
+    ]},
+    { name:"Rosca na máquina", muscle:"Bíceps", specs:["3×10–12","45s","sem balanço"], tip:"Cotovelos fixos no apoio. Não levante o ombro. Segure 1s no pico.", alts:[
+      {img:"exercicios/rosca-maquina.jpg", t:"Jeito 1 — Máquina scott/preacher", d:"Axilas no apoio, desce até quase estender."},
+      {img:"exercicios/rosca-forma-1.png", t:"Jeito 2 — Máquina de rosca sentada", d:"Mesmo estímulo se o preacher estiver ocupado."}
+    ]},
+    { name:"Puxada pegada aberta (variação)", muscle:"Dorsal", specs:["3×12","45s","só se sobrar tempo"], tip:"Fecha o treino de costas com pegada mais aberta e menos carga. Serve se a primeira puxada foi pegada média.", alts:[
+      {img:"exercicios/puxada-aberta-1.gif", t:"Jeito 1 — Início", d:"Braços longos, ombro elevado com controle."},
+      {img:"exercicios/puxada-aberta-2.gif", t:"Jeito 2 — Barra na clavícula", d:"Leva a barra ao peito alto, sem passar atrás da cabeça."}
+    ]}
+  ],
+  3: [
+    { name:"Leg press 45°", muscle:"Quadríceps + glúteo", specs:["4×12–15","50–60s","3s na descida"], tip:"Pés na meia plataforma, joelho alinhado com o pé. Não trave no topo. Profundidade até ~90° se o joelho permitir.", alts:[
+      {img:"exercicios/legpress-foto.jpg", t:"Jeito 1 — Leg press 45°", d:"Lombar colada no encosto o tempo todo."},
+      {img:"exercicios/hack-1.png", t:"Jeito 2 — Hack squat", d:"Se o 45° estiver cheio, o hack pega o mesmo quadríceps com eixo guiado."}
+    ]},
+    { name:"Cadeira extensora", muscle:"Quadríceps", specs:["3×12–15","45s","1s no topo"], tip:"Ajuste o pad na frente do tornozelo. Sobe até quase estender, sem chutar.", alts:[
+      {img:"exercicios/extensora.jpg", t:"Jeito 1 — Máquina extensora", d:"Costas no encosto, segura 1s em cima."},
+      {img:"exercicios/extensora-1.png", t:"Jeito 2 — Execução ilustrada", d:"Mesmo padrão: só o joelho se move."}
+    ]},
+    { name:"Cadeira adutora", muscle:"Adutores / interno da coxa", specs:["3×15–20","40s","squeeze"], tip:"Fecha as pernas com controle. Não use carga que faça o quadril sair do banco.", alts:[
+      {img:"exercicios/adutora-1.png", t:"Jeito 1 — Máquina adutora (aberta)", d:"Amplitude confortável, sem dor na virilha."},
+      {img:"exercicios/adutora-2.png", t:"Jeito 2 — Fecha contra a carga", d:"Aperta 1s no meio e volta em 3 segundos."}
+    ]},
+    { name:"Panturrilha", muscle:"Gastrocnêmio / sóleo", specs:["4×12–15","40s","alonga embaixo"], tip:"Sobe na ponta do pé, desce até alongar. Joelho mole na versão em pé; joelho fletido na sentada (sóleo).", alts:[
+      {img:"exercicios/panturrilha-1.png", t:"Jeito 1 — Em pé na máquina", d:"Joelho quase estendido, sobe alto."},
+      {img:"exercicios/panturrilha-sentada-2.gif", t:"Jeito 2 — Sentada", d:"Melhor para sóleo e para quem sente a lombar na em pé."}
+    ]},
+    { name:"Abdominal na polia", muscle:"Core", specs:["3×15–20","40s",""], tip:"Mesma lógica da segunda: enrola o tronco, não puxa só o braço.", alts:[
+      {img:"exercicios/abdominal-cabo-1.png", t:"Jeito 1 — Início", d:"Cabo alto, joelhos estáveis."},
+      {img:"exercicios/abdominal-cabo-2.png", t:"Jeito 2 — Flexão do tronco", d:"Expira e leva o peito em direção às coxas."}
+    ]},
+    { name:"Agachamento guiado (opcional)", muscle:"Quadríceps", specs:["3×10–12","60s","se ainda houver tempo"], tip:"Só se o joelho estiver bem. Profundidade até a coxa quase paralela. Calcanhar não levanta.", alts:[
+      {img:"exercicios/smith-agachamento.png", t:"Jeito 1 — Smith", d:"Barra guiada, pés um pouco à frente."},
+      {img:"exercicios/hack-2.png", t:"Jeito 2 — Hack", d:"Mais estável para quem ainda não confia no livre."}
+    ]}
+  ],
+  4: [
+    { name:"Supino na máquina", muscle:"Peito", specs:["3×12","45s","alterna com puxada"], tip:"Circuito: termine a série e vá direto para a puxada. Depois descanse 45s.", alts:[
+      {img:"exercicios/peito-banco-maquina.jpg", t:"Jeito 1 — Máquina de supino", d:"Mesmo peito da segunda, carga um pouco menor hoje."},
+      {img:"exercicios/peito-maquina.jpg", t:"Jeito 2 — Chest press sentada", d:"Troque se o banco da máquina estiver ocupado."}
+    ]},
+    { name:"Puxada frente", muscle:"Costas", specs:["3×12","45s","par com o supino"], tip:"Segunda do par. Mantém a frequência alta.", alts:[
+      {img:"exercicios/puxada-foto.jpg", t:"Jeito 1 — Polia alta", d:"Pegada média, barra à clavícula."},
+      {img:"exercicios/puxada-maquina.jpg", t:"Jeito 2 — Máquina de puxada", d:"Use se a polia livre estiver cheia."}
+    ]},
+    { name:"Crossover / crucifixo na polia", muscle:"Peito", specs:["3×15","40s","squeeze"], tip:"Passo à frente, leve inclinação do tronco, mãos se encontram na frente do umbigo.", alts:[
+      {img:"exercicios/crossover.png", t:"Jeito 1 — Crossover", d:"Polias altas, arco amplo."},
+      {img:"exercicios/pec-deck.jpg", t:"Jeito 2 — Peck deck", d:"Mais estável se o crossover estiver ocupado."}
+    ]},
+    { name:"Remada sentada", muscle:"Costas", specs:["3×12","45s",""], tip:"Triângulo ou pegada neutra. Puxa ao umbigo.", alts:[
+      {img:"exercicios/remada-forma-1.png", t:"Jeito 1 — Polia baixa", d:"Peito aberto, alonga o dorsal no início."},
+      {img:"exercicios/remada-forma-2.png", t:"Jeito 2 — Contração", d:"Cotovelos rascam o tronco."}
+    ]},
+    { name:"Tríceps pulley", muscle:"Tríceps", specs:["3×15","40s",""], tip:"Carga moderada, ritmo rápido controlado. Hoje é metabólico, não recorde.", alts:[
+      {img:"exercicios/triceps-corda-inicio.png", t:"Jeito 1 — Corda", d:"Começa com os cotovelos dobrados a 90°."},
+      {img:"exercicios/triceps-barra-inicio.png", t:"Jeito 2 — Barra V", d:"Mais carga com menos estresse no pulso."}
+    ]},
+    { name:"Rosca na máquina ou polia", muscle:"Bíceps", specs:["3×12–15","40s",""], tip:"Fecha o par de braços. Sem balanço de tronco.", alts:[
+      {img:"exercicios/rosca-maquina-2.jpg", t:"Jeito 1 — Máquina", d:"Apoio no peito/axilas."},
+      {img:"exercicios/rosca-forma-2.png", t:"Jeito 2 — Execução", d:"Sobe até o pico e desce em 3s."}
+    ]}
+  ],
+  5: [
+    { name:"Ponte de quadril / hip thrust", muscle:"Glúteo", specs:["4×12–15","50s","1s no topo"], tip:"Se não houver banco de hip thrust, faça a ponte no chão ou com os ombros no banco. Queixo baixo, empurra o púbis para cima.", alts:[
+      {img:"exercicios/gluteo-ponte-1.png", t:"Jeito 1 — Ponte no chão", d:"Pés próximos, sobe até o quadril alinhar."},
+      {img:"exercicios/gluteo-ponte-2.png", t:"Jeito 2 — Ponte com joelhos dobrados", d:"Mesmo padrão; pode colocar anilha no quadril."}
+    ]},
+    { name:"Mesa flexora", muscle:"Posterior de coxa", specs:["3×12–15","45s","quadril colado"], tip:"Não levante o quadril. Desce lento. Pode ir unilateral na última série.", alts:[
+      {img:"exercicios/flexora-deitada.jpg", t:"Jeito 1 — Deitada", d:"Pad acima do calcanhar, quadril colado."},
+      {img:"exercicios/flexora-sentada-1.png", t:"Jeito 2 — Sentada", d:"Mais confortável para a lombar; mesmo músculo."}
+    ]},
+    { name:"Cadeira abdutora", muscle:"Glúteo médio", specs:["3×15–20","40s","abre com controle"], tip:"Abre contra a carga sem jogar o tronco para trás. Pé inteiro no apoio.", alts:[
+      {img:"exercicios/abdutora.jpg", t:"Jeito 1 — Máquina abdutora", d:"Ajuste o banco, abre até sentir o lado do glúteo."},
+      {img:"exercicios/elevacao-lateral-perna.jpg", t:"Jeito 2 — Elevação lateral de perna", d:"Se a máquina acabar: deitada de lado, perna de cima sobe."}
+    ]},
+    { name:"Coice na polia (kickback)", muscle:"Glúteo", specs:["3×12–15 / lado","40s","perna quase estendida"], tip:"Tronco estável, não gire a lombar. Empurra o calcanhar para trás e um pouco para cima.", alts:[
+      {img:"exercicios/kickback-1.png", t:"Jeito 1 — Início", d:"Tornozelo no round/strap, joelho levemente flexionado."},
+      {img:"exercicios/kickback-2.png", t:"Jeito 2 — Extensão", d:"Estica a perna para trás sem arquear as costas."}
+    ]},
+    { name:"Hiperextensão / banco romano", muscle:"Lombar + glúteo", specs:["3×12–15","45s","não hiperextenda"], tip:"Sobe até o corpo ficar em linha. Para de definir, não vai além. Braços no peito.", alts:[
+      {img:"exercicios/hiperextensao.gif", t:"Jeito 1 — Cadeira romana", d:"Quadril no apoio, sobe em linha."},
+      {img:"exercicios/hiperextensao-banco.webp", t:"Jeito 2 — Banco de extensão", d:"Mesmo movimento se a romana estiver ocupada."}
+    ]},
+    { name:"Panturrilha sentada", muscle:"Sóleo", specs:["3×15–20","40s",""], tip:"Joelho dobrado. Alonga bem embaixo — ajuda tornozelo e estética da panturrilha.", alts:[
+      {img:"exercicios/panturrilha-sentada-1.gif", t:"Jeito 1 — Sentada (início)", d:"Pad nas coxas, desce alongando."},
+      {img:"exercicios/panturrilha-sentada-2.gif", t:"Jeito 2 — Sentada (topo)", d:"Sobe na ponta dos pés e segura 1s."}
+    ]}
+  ]
+};
+
+function esc(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+function cardHTML(day, i, ex){
+  const id = day + "-" + i;
+  const done = !!state.d[id];
+  const w = state.w[id] || "";
+  const alts = ex.alts.map(a => `
+    <figure onclick='openLb(${JSON.stringify(a.img)}, ${JSON.stringify(a.t + " — " + a.d)})'>
+      <img src="${esc(a.img)}" alt="${esc(a.t)}" loading="lazy">
+      <figcaption><strong>${esc(a.t)}</strong>${esc(a.d)}</figcaption>
+    </figure>`).join("");
+  const pills = ex.specs.filter(Boolean).map(s => `<span class="spec-pill">${esc(s)}</span>`).join("");
+  return `<article class="card ${done?'done':''}" id="card-${id}">
+    <div class="alts">${alts}</div>
+    <div class="card-body">
+      <span class="muscle-tag">${esc(ex.muscle)}</span>
+      <div class="card-title">${esc(ex.name)}</div>
+      <div class="specs">${pills}</div>
+      <p class="tip">${esc(ex.tip)}</p>
+      <div class="controls">
+        <label class="weight-box">kg <input inputmode="decimal" value="${esc(w)}" onchange="setW('${id}', this.value)" placeholder="0"></label>
+        <button class="btn-timer" type="button" onclick="startTimer(50)">Descanso 50s</button>
+        <label class="check-label"><input type="checkbox" ${done?'checked':''} onchange="setDone('${id}', this.checked)"> Feito</label>
+      </div>
+    </div>
+  </article>`;
+}
+
+function render(){
+  for (const day of [1,2,3,4,5]) {
+    const root = document.getElementById("grid-" + day);
+    root.innerHTML = DAYS[day].map((ex,i) => cardHTML(day,i,ex)).join("");
+    const done = DAYS[day].filter((_,i) => state.d[day+"-"+i]).length;
+    const el = document.querySelector(`[data-progress="p${day}"]`);
+    if (el) el.textContent = done + " / " + DAYS[day].length + " exercícios marcados hoje";
+  }
+}
+function setW(id, v){ state.w[id]=v; save(); }
+function setDone(id, on){
+  if (on) state.d[id]=1; else delete state.d[id];
+  save();
+  const card = document.getElementById("card-"+id);
+  if (card) card.classList.toggle("done", on);
+  render();
+}
+function openLb(src, cap){
+  document.getElementById("lb-img").src = src;
+  document.getElementById("lb-cap").textContent = cap;
+  document.getElementById("lightbox").classList.add("open");
+}
+function closeLb(){ document.getElementById("lightbox").classList.remove("open"); document.getElementById("lb-img").src=""; }
+
+let tHandle=null;
+function startTimer(sec){
+  stopTimer();
+  const box = document.getElementById("timer");
+  const n = document.getElementById("timer-count");
+  let left = sec;
+  n.textContent = left;
+  box.classList.add("open");
+  tHandle = setInterval(() => {
+    left--; n.textContent = left;
+    if (left <= 0) stopTimer();
+  }, 1000);
+}
+function stopTimer(){ clearInterval(tHandle); document.getElementById("timer").classList.remove("open"); }
+
+(function selectToday(){
+  const map = {1:"t1",2:"t2",3:"t3",4:"t4",5:"t5",6:"t6",0:"t6"};
+  const q = new URLSearchParams(location.search).get("dia");
+  const id = (q && document.getElementById("t"+q)) ? "t"+q : map[new Date().getDay()];
+  document.getElementById(id).checked = true;
+  document.querySelector(`label[for="${id}"]`).classList.add("today");
+})();
+render();
+</script>
+</body>
+</html>

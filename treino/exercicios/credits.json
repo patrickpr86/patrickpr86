@@ -1,0 +1,551 @@
+[
+  {
+    "files": [
+      "peito-maquina.jpg"
+    ],
+    "source": "Girl doing chest press machine exercise.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Tyler  Read",
+    "page": "https://commons.wikimedia.org/wiki/File:Girl_doing_chest_press_machine_exercise.jpg"
+  },
+  {
+    "files": [
+      "peito-banco-maquina.jpg"
+    ],
+    "source": "Bench press Machine.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Aliva_Sahoo\" title=\"User:Aliva Sahoo\">Aliva Sahoo</a>",
+    "page": "https://commons.wikimedia.org/wiki/File:Bench_press_Machine.jpg"
+  },
+  {
+    "files": [
+      "peito-inclinado-inicio.png"
+    ],
+    "source": "Incline-chest-press-1.png",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Incline-chest-press-1.png"
+  },
+  {
+    "files": [
+      "peito-inclinado-fim.png"
+    ],
+    "source": "Incline-chest-press-2.png",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Incline-chest-press-2.png"
+  },
+  {
+    "files": [
+      "pec-deck.jpg"
+    ],
+    "source": "Pec deck Fly.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Aliva_Sahoo\" title=\"User:Aliva Sahoo\">Aliva Sahoo</a>",
+    "page": "https://commons.wikimedia.org/wiki/File:Pec_deck_Fly.jpg"
+  },
+  {
+    "files": [
+      "crossover.png"
+    ],
+    "source": "Cable-crossover-1.png",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Cable-crossover-1.png"
+  },
+  {
+    "files": [
+      "crossover-forma.png"
+    ],
+    "source": "Cable crossover 1.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Cable_crossover_1.svg"
+  },
+  {
+    "files": [
+      "ombro-maquina-foto.jpg"
+    ],
+    "source": "ShoulderPressMachineExercise.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:GeorgeStepanek\" title=\"User:GeorgeStepanek\">GeorgeStepanek</a> assumed (based on copyright claims).",
+    "page": "https://commons.wikimedia.org/wiki/File:ShoulderPressMachineExercise.JPG"
+  },
+  {
+    "files": [
+      "ombro-press.jpg"
+    ],
+    "source": "Shoulder Press.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Aliva_Sahoo\" title=\"User:Aliva Sahoo\">Aliva Sahoo</a>",
+    "page": "https://commons.wikimedia.org/wiki/File:Shoulder_Press.jpg"
+  },
+  {
+    "files": [
+      "ombro-voador.jpg"
+    ],
+    "source": "Shoulder Fly Machine.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Aliva_Sahoo\" title=\"User:Aliva Sahoo\">Aliva Sahoo</a>",
+    "page": "https://commons.wikimedia.org/wiki/File:Shoulder_Fly_Machine.jpg"
+  },
+  {
+    "files": [
+      "elevacao-lateral.jpg"
+    ],
+    "source": "DumbbellLateralRaise.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:GeorgeStepanek\" title=\"User:GeorgeStepanek\">GeorgeStepanek</a> assumed (based on copyright claims).",
+    "page": "https://commons.wikimedia.org/wiki/File:DumbbellLateralRaise.JPG"
+  },
+  {
+    "files": [
+      "posterior-ombro-1.png"
+    ],
+    "source": "Lying rear lateral raise 1.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Lying_rear_lateral_raise_1.svg"
+  },
+  {
+    "files": [
+      "posterior-ombro-2.png"
+    ],
+    "source": "Lying rear lateral raise 2.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Lying_rear_lateral_raise_2.svg"
+  },
+  {
+    "files": [
+      "face-pull-1.png"
+    ],
+    "source": "Bent over lateral cable raises 1.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Bent_over_lateral_cable_raises_1.svg"
+  },
+  {
+    "files": [
+      "face-pull-2.png"
+    ],
+    "source": "Bent over lateral cable raises 2.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Bent_over_lateral_cable_raises_2.svg"
+  },
+  {
+    "files": [
+      "triceps-corda-inicio.png"
+    ],
+    "source": "Triceps pushdown with rope and cable 1.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Triceps_pushdown_with_rope_and_cable_1.svg"
+  },
+  {
+    "files": [
+      "triceps-corda-fim.png"
+    ],
+    "source": "Triceps pushdown with rope and cable 2.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Triceps_pushdown_with_rope_and_cable_2.svg"
+  },
+  {
+    "files": [
+      "triceps-barra-inicio.png"
+    ],
+    "source": "Triceps pushdown with v bar and cable 1.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Triceps_pushdown_with_v_bar_and_cable_1.svg"
+  },
+  {
+    "files": [
+      "triceps-barra-fim.png"
+    ],
+    "source": "Triceps pushdown with v bar and cable 2.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Triceps_pushdown_with_v_bar_and_cable_2.svg"
+  },
+  {
+    "files": [
+      "puxada-foto.jpg"
+    ],
+    "source": "Girl doing lat pulldown exercise.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Tyler  Read",
+    "page": "https://commons.wikimedia.org/wiki/File:Girl_doing_lat_pulldown_exercise.jpg"
+  },
+  {
+    "files": [
+      "puxada-maquina.jpg"
+    ],
+    "source": "Lat Pull down Machine.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:SAgbley\" title=\"User:SAgbley\">SAgbley</a>",
+    "page": "https://commons.wikimedia.org/wiki/File:Lat_Pull_down_Machine.jpg"
+  },
+  {
+    "files": [
+      "puxada-execucao.jpg"
+    ],
+    "source": "PulldownMachineExercise.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:GeorgeStepanek\" title=\"User:GeorgeStepanek\">GeorgeStepanek</a> assumed (based on copyright claims).",
+    "page": "https://commons.wikimedia.org/wiki/File:PulldownMachineExercise.JPG"
+  },
+  {
+    "files": [
+      "puxada-aberta-1.gif"
+    ],
+    "source": "Wide-grip-lat-pull-down-1.gif",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Wide-grip-lat-pull-down-1.gif"
+  },
+  {
+    "files": [
+      "puxada-aberta-2.gif"
+    ],
+    "source": "Wide-grip-lat-pull-down-2.gif",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Wide-grip-lat-pull-down-2.gif"
+  },
+  {
+    "files": [
+      "remada-1.png"
+    ],
+    "source": "Cable-seated-rows-1.png",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Cable-seated-rows-1.png"
+  },
+  {
+    "files": [
+      "remada-2.png"
+    ],
+    "source": "Cable-seated-rows-2.png",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Cable-seated-rows-2.png"
+  },
+  {
+    "files": [
+      "remada-forma-1.png"
+    ],
+    "source": "Seated cable rows 1.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated_cable_rows_1.svg"
+  },
+  {
+    "files": [
+      "remada-forma-2.png"
+    ],
+    "source": "Seated cable rows 2.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated_cable_rows_2.svg"
+  },
+  {
+    "files": [
+      "rosca-maquina.jpg"
+    ],
+    "source": "Bicep curl machine.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Aliva_Sahoo\" title=\"User:Aliva Sahoo\">Aliva Sahoo</a>",
+    "page": "https://commons.wikimedia.org/wiki/File:Bicep_curl_machine.jpg"
+  },
+  {
+    "files": [
+      "rosca-maquina-2.jpg"
+    ],
+    "source": "Bicep Machine.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Aliva_Sahoo\" title=\"User:Aliva Sahoo\">Aliva Sahoo</a>",
+    "page": "https://commons.wikimedia.org/wiki/File:Bicep_Machine.jpg"
+  },
+  {
+    "files": [
+      "rosca-forma-1.png"
+    ],
+    "source": "Bicep curl with machine 1.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Bicep_curl_with_machine_1.svg"
+  },
+  {
+    "files": [
+      "rosca-forma-2.png"
+    ],
+    "source": "Bicep curl with machine 2.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Bicep_curl_with_machine_2.svg"
+  },
+  {
+    "files": [
+      "abdominal-cabo-1.png"
+    ],
+    "source": "Seated ab crunch with cable 1.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated_ab_crunch_with_cable_1.svg"
+  },
+  {
+    "files": [
+      "abdominal-cabo-2.png"
+    ],
+    "source": "Seated ab crunch with cable 2.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated_ab_crunch_with_cable_2.svg"
+  },
+  {
+    "files": [
+      "legpress-foto.jpg"
+    ],
+    "source": "Girl playing weights with legs on the exercise machine.jpg",
+    "license": "CC BY 2.0",
+    "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/202846129@N03\">Nenad Stojkovic</a>",
+    "page": "https://commons.wikimedia.org/wiki/File:Girl_playing_weights_with_legs_on_the_exercise_machine.jpg"
+  },
+  {
+    "files": [
+      "legpress-homem.jpg"
+    ],
+    "source": "Young man using a leg press machine at the gym.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Nenad Stojkovic",
+    "page": "https://commons.wikimedia.org/wiki/File:Young_man_using_a_leg_press_machine_at_the_gym.jpg"
+  },
+  {
+    "files": [
+      "legpress-45.jpg"
+    ],
+    "source": "Leg Press 2.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:SAgbley\" title=\"User:SAgbley\">SAgbley</a>",
+    "page": "https://commons.wikimedia.org/wiki/File:Leg_Press_2.jpg"
+  },
+  {
+    "files": [
+      "legpress-maquina.jpg"
+    ],
+    "source": "Leg Press Machine.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Paulmcdonald\" title=\"User:Paulmcdonald\">Paulmcdonald</a>",
+    "page": "https://commons.wikimedia.org/wiki/File:Leg_Press_Machine.jpg"
+  },
+  {
+    "files": [
+      "extensora.jpg"
+    ],
+    "source": "Leg Extension.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Aliva_Sahoo\" title=\"User:Aliva Sahoo\">Aliva Sahoo</a>",
+    "page": "https://commons.wikimedia.org/wiki/File:Leg_Extension.jpg"
+  },
+  {
+    "files": [
+      "extensora-1.png"
+    ],
+    "source": "Leg extensions 1.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Leg_extensions_1.svg"
+  },
+  {
+    "files": [
+      "extensora-2.png"
+    ],
+    "source": "Leg extensions 2.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Leg_extensions_2.svg"
+  },
+  {
+    "files": [
+      "flexora-deitada.jpg"
+    ],
+    "source": "LyingLegCurlMachineExercise.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:GeorgeStepanek\" title=\"User:GeorgeStepanek\">GeorgeStepanek</a> assumed (based on copyright claims).",
+    "page": "https://commons.wikimedia.org/wiki/File:LyingLegCurlMachineExercise.JPG"
+  },
+  {
+    "files": [
+      "flexora-sentada-1.png"
+    ],
+    "source": "Seated-leg-curl-1.png",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated-leg-curl-1.png"
+  },
+  {
+    "files": [
+      "flexora-sentada-2.png"
+    ],
+    "source": "Seated-leg-curl-2.png",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated-leg-curl-2.png"
+  },
+  {
+    "files": [
+      "flexora-forma-1.png"
+    ],
+    "source": "Seated leg curl 1.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated_leg_curl_1.svg"
+  },
+  {
+    "files": [
+      "flexora-forma-2.png"
+    ],
+    "source": "Seated leg curl 2.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated_leg_curl_2.svg"
+  },
+  {
+    "files": [
+      "adutora-1.png"
+    ],
+    "source": "Hip adduction 1.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Hip_adduction_1.svg"
+  },
+  {
+    "files": [
+      "adutora-2.png"
+    ],
+    "source": "Hip adduction 2.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Hip_adduction_2.svg"
+  },
+  {
+    "files": [
+      "abdutora.jpg"
+    ],
+    "source": "Hip abductor machine.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Teemeah\" class=\"mw-redirect\" title=\"User:Teemeah\">Teemeah</a>",
+    "page": "https://commons.wikimedia.org/wiki/File:Hip_abductor_machine.jpg"
+  },
+  {
+    "files": [
+      "elevacao-lateral-perna.jpg"
+    ],
+    "source": "Side Leg Raise.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Klewis425&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Klewis425 (page does not exist)\">Klewis425</a>",
+    "page": "https://commons.wikimedia.org/wiki/File:Side_Leg_Raise.jpg"
+  },
+  {
+    "files": [
+      "panturrilha-1.png"
+    ],
+    "source": "Standing calf raises using machine 1.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Standing_calf_raises_using_machine_1.svg"
+  },
+  {
+    "files": [
+      "panturrilha-2.png"
+    ],
+    "source": "Standing calf raises using machine 2.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Standing_calf_raises_using_machine_2.svg"
+  },
+  {
+    "files": [
+      "panturrilha-sentada-2.gif"
+    ],
+    "source": "Seated-calf-raise-2.gif",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Seated-calf-raise-2.gif"
+  },
+  {
+    "files": [
+      "hack-1.png"
+    ],
+    "source": "Hack squat machine 1.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Hack_squat_machine_1.svg"
+  },
+  {
+    "files": [
+      "hack-2.png"
+    ],
+    "source": "Hack-squat-1-856x1024.png",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Hack-squat-1-856x1024.png"
+  },
+  {
+    "files": [
+      "smith-agachamento.png"
+    ],
+    "source": "Smith machine squats 1.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Smith_machine_squats_1.svg"
+  },
+  {
+    "files": [
+      "gluteo-ponte-2.png"
+    ],
+    "source": "Bent-knee-hip-raise-2.png",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:Bent-knee-hip-raise-2.png"
+  },
+  {
+    "files": [
+      "kickback-1.png"
+    ],
+    "source": "One legged cable kickback 1.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:One_legged_cable_kickback_1.svg"
+  },
+  {
+    "files": [
+      "kickback-2.png"
+    ],
+    "source": "One legged cable kickback 2.svg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic",
+    "page": "https://commons.wikimedia.org/wiki/File:One_legged_cable_kickback_2.svg"
+  },
+  {
+    "files": [
+      "hiperextensao.gif"
+    ],
+    "source": "Roman chair (hyperextension) animation.gif",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:O%27Dea\" class=\"mw-redirect\" title=\"User:O'Dea\">O'Dea</a>",
+    "page": "https://commons.wikimedia.org/wiki/File:Roman_chair_%28hyperextension%29_animation.gif"
+  },
+  {
+    "files": [
+      "hiperextensao-banco.webp"
+    ],
+    "source": "Back extension bench.webp",
+    "license": "CC0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Wikideas1\" title=\"User:Wikideas1\">Wikideas1</a>",
+    "page": "https://commons.wikimedia.org/wiki/File:Back_extension_bench.webp"
+  }
+]

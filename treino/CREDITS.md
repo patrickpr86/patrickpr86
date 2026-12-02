@@ -1,0 +1,64 @@
+# Créditos das imagens
+Todas as fotos/ilustrações estão na pasta `exercicios/` (cópias locais, sem hotlink).
+Licenças Creative Commons do [Wikimedia Commons](https://commons.wikimedia.org/). Ilustrações de forma: **Everkinetic** (CC BY-SA).
+- `peito-maquina.jpg` — Girl doing chest press machine exercise.jpg — CC BY 2.0 — Tyler  Read — https://commons.wikimedia.org/wiki/File:Girl_doing_chest_press_machine_exercise.jpg
+- `peito-banco-maquina.jpg` — Bench press Machine.jpg — CC BY-SA 4.0 — Aliva Sahoo — https://commons.wikimedia.org/wiki/File:Bench_press_Machine.jpg
+- `peito-inclinado-inicio.png` — Incline-chest-press-1.png — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Incline-chest-press-1.png
+- `peito-inclinado-fim.png` — Incline-chest-press-2.png — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Incline-chest-press-2.png
+- `pec-deck.jpg` — Pec deck Fly.jpg — CC BY-SA 4.0 — Aliva Sahoo — https://commons.wikimedia.org/wiki/File:Pec_deck_Fly.jpg
+- `crossover.png` — Cable-crossover-1.png — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Cable-crossover-1.png
+- `crossover-forma.png` — Cable crossover 1.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Cable_crossover_1.svg
+- `ombro-maquina-foto.jpg` — ShoulderPressMachineExercise.JPG — CC BY-SA 3.0 — No machine-readable author provided. GeorgeStepanek assumed (based on copyright claims). — https://commons.wikimedia.org/wiki/File:ShoulderPressMachineExercise.JPG
+- `ombro-press.jpg` — Shoulder Press.jpg — CC BY-SA 4.0 — Aliva Sahoo — https://commons.wikimedia.org/wiki/File:Shoulder_Press.jpg
+- `ombro-voador.jpg` — Shoulder Fly Machine.jpg — CC BY-SA 4.0 — Aliva Sahoo — https://commons.wikimedia.org/wiki/File:Shoulder_Fly_Machine.jpg
+- `elevacao-lateral.jpg` — DumbbellLateralRaise.JPG — CC BY-SA 3.0 — No machine-readable author provided. GeorgeStepanek assumed (based on copyright claims). — https://commons.wikimedia.org/wiki/File:DumbbellLateralRaise.JPG
+- `posterior-ombro-1.png` — Lying rear lateral raise 1.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Lying_rear_lateral_raise_1.svg
+- `posterior-ombro-2.png` — Lying rear lateral raise 2.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Lying_rear_lateral_raise_2.svg
+- `face-pull-1.png` — Bent over lateral cable raises 1.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Bent_over_lateral_cable_raises_1.svg
+- `face-pull-2.png` — Bent over lateral cable raises 2.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Bent_over_lateral_cable_raises_2.svg
+- `triceps-corda-inicio.png` — Triceps pushdown with rope and cable 1.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Triceps_pushdown_with_rope_and_cable_1.svg
+- `triceps-corda-fim.png` — Triceps pushdown with rope and cable 2.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Triceps_pushdown_with_rope_and_cable_2.svg
+- `triceps-barra-inicio.png` — Triceps pushdown with v bar and cable 1.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Triceps_pushdown_with_v_bar_and_cable_1.svg
+- `triceps-barra-fim.png` — Triceps pushdown with v bar and cable 2.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Triceps_pushdown_with_v_bar_and_cable_2.svg
+- `puxada-foto.jpg` — Girl doing lat pulldown exercise.jpg — CC BY 2.0 — Tyler  Read — https://commons.wikimedia.org/wiki/File:Girl_doing_lat_pulldown_exercise.jpg
+- `puxada-maquina.jpg` — Lat Pull down Machine.jpg — CC BY-SA 4.0 — SAgbley — https://commons.wikimedia.org/wiki/File:Lat_Pull_down_Machine.jpg
+- `puxada-execucao.jpg` — PulldownMachineExercise.JPG — CC BY-SA 3.0 — No machine-readable author provided. GeorgeStepanek assumed (based on copyright claims). — https://commons.wikimedia.org/wiki/File:PulldownMachineExercise.JPG
+- `puxada-aberta-1.gif` — Wide-grip-lat-pull-down-1.gif — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Wide-grip-lat-pull-down-1.gif
+- `puxada-aberta-2.gif` — Wide-grip-lat-pull-down-2.gif — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Wide-grip-lat-pull-down-2.gif
+- `remada-1.png` — Cable-seated-rows-1.png — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Cable-seated-rows-1.png
+- `remada-2.png` — Cable-seated-rows-2.png — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Cable-seated-rows-2.png
+- `remada-forma-1.png` — Seated cable rows 1.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Seated_cable_rows_1.svg
+- `remada-forma-2.png` — Seated cable rows 2.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Seated_cable_rows_2.svg
+- `rosca-maquina.jpg` — Bicep curl machine.jpg — CC BY-SA 4.0 — Aliva Sahoo — https://commons.wikimedia.org/wiki/File:Bicep_curl_machine.jpg
+- `rosca-maquina-2.jpg` — Bicep Machine.jpg — CC BY-SA 4.0 — Aliva Sahoo — https://commons.wikimedia.org/wiki/File:Bicep_Machine.jpg
+- `rosca-forma-1.png` — Bicep curl with machine 1.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Bicep_curl_with_machine_1.svg
+- `rosca-forma-2.png` — Bicep curl with machine 2.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Bicep_curl_with_machine_2.svg
+- `abdominal-cabo-1.png` — Seated ab crunch with cable 1.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Seated_ab_crunch_with_cable_1.svg
+- `abdominal-cabo-2.png` — Seated ab crunch with cable 2.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Seated_ab_crunch_with_cable_2.svg
+- `legpress-foto.jpg` — Girl playing weights with legs on the exercise machine.jpg — CC BY 2.0 — Nenad Stojkovic — https://commons.wikimedia.org/wiki/File:Girl_playing_weights_with_legs_on_the_exercise_machine.jpg
+- `legpress-homem.jpg` — Young man using a leg press machine at the gym.jpg — CC BY 2.0 — Nenad Stojkovic — https://commons.wikimedia.org/wiki/File:Young_man_using_a_leg_press_machine_at_the_gym.jpg
+- `legpress-45.jpg` — Leg Press 2.jpg — CC BY-SA 4.0 — SAgbley — https://commons.wikimedia.org/wiki/File:Leg_Press_2.jpg
+- `legpress-maquina.jpg` — Leg Press Machine.jpg — CC BY-SA 4.0 — Paulmcdonald — https://commons.wikimedia.org/wiki/File:Leg_Press_Machine.jpg
+- `extensora.jpg` — Leg Extension.jpg — CC BY-SA 4.0 — Aliva Sahoo — https://commons.wikimedia.org/wiki/File:Leg_Extension.jpg
+- `extensora-1.png` — Leg extensions 1.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Leg_extensions_1.svg
+- `extensora-2.png` — Leg extensions 2.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Leg_extensions_2.svg
+- `flexora-deitada.jpg` — LyingLegCurlMachineExercise.JPG — CC BY-SA 3.0 — No machine-readable author provided. GeorgeStepanek assumed (based on copyright claims). — https://commons.wikimedia.org/wiki/File:LyingLegCurlMachineExercise.JPG
+- `flexora-sentada-1.png` — Seated-leg-curl-1.png — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Seated-leg-curl-1.png
+- `flexora-sentada-2.png` — Seated-leg-curl-2.png — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Seated-leg-curl-2.png
+- `flexora-forma-1.png` — Seated leg curl 1.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Seated_leg_curl_1.svg
+- `flexora-forma-2.png` — Seated leg curl 2.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Seated_leg_curl_2.svg
+- `adutora-1.png` — Hip adduction 1.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Hip_adduction_1.svg
+- `adutora-2.png` — Hip adduction 2.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Hip_adduction_2.svg
+- `abdutora.jpg` — Hip abductor machine.jpg — CC BY-SA 4.0 — Teemeah — https://commons.wikimedia.org/wiki/File:Hip_abductor_machine.jpg
+- `elevacao-lateral-perna.jpg` — Side Leg Raise.jpg — CC BY-SA 3.0 — Klewis425 — https://commons.wikimedia.org/wiki/File:Side_Leg_Raise.jpg
+- `panturrilha-1.png` — Standing calf raises using machine 1.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Standing_calf_raises_using_machine_1.svg
+- `panturrilha-2.png` — Standing calf raises using machine 2.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Standing_calf_raises_using_machine_2.svg
+- `panturrilha-sentada-2.gif` — Seated-calf-raise-2.gif — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Seated-calf-raise-2.gif
+- `hack-1.png` — Hack squat machine 1.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Hack_squat_machine_1.svg
+- `hack-2.png` — Hack-squat-1-856x1024.png — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Hack-squat-1-856x1024.png
+- `smith-agachamento.png` — Smith machine squats 1.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Smith_machine_squats_1.svg
+- `gluteo-ponte-2.png` — Bent-knee-hip-raise-2.png — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:Bent-knee-hip-raise-2.png
+- `kickback-1.png` — One legged cable kickback 1.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:One_legged_cable_kickback_1.svg
+- `kickback-2.png` — One legged cable kickback 2.svg — CC BY-SA 3.0 — Everkinetic — https://commons.wikimedia.org/wiki/File:One_legged_cable_kickback_2.svg
+- `hiperextensao.gif` — Roman chair (hyperextension) animation.gif — CC BY-SA 4.0 — O'Dea — https://commons.wikimedia.org/wiki/File:Roman_chair_%28hyperextension%29_animation.gif
+- `hiperextensao-banco.webp` — Back extension bench.webp — CC0 — Wikideas1 — https://commons.wikimedia.org/wiki/File:Back_extension_bench.webp
